@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ҷадвали дарсӣ — 3201-Б</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f7fb;
+        color: #1f2937;
+        padding: 30px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* Header */
+      .header {
+        background: linear-gradient(135deg, #2563eb, #4f46e5);
+        color: white;
+        padding: 30px;
+        border-radius: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 10px 30px rgba(37, 99, 235, 0.2);
+      }
+
+      .header h1 {
+        font-size: 32px;
+        margin-bottom: 8px;
+      }
+
+      .header p {
+        font-size: 16px;
+        opacity: 0.9;
+      }
+
+      /* Day */
+      .day {
+        background: white;
+        border-radius: 18px;
+        margin-bottom: 25px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+        border: 1px solid #e5e7eb;
+      }
+
+      .day-title {
+        padding: 18px 22px;
+        background: #111827;
+        color: white;
+        font-size: 21px;
+        font-weight: bold;
+      }
+
+      /* Table */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th {
+        background: #eef2ff;
+        color: #3730a3;
+        padding: 15px;
+        text-align: left;
+        font-size: 14px;
+      }
+
+      td {
+        padding: 17px 15px;
+        border-top: 1px solid #e5e7eb;
+        vertical-align: middle;
+        font-size: 15px;
+      }
+
+      tr:hover td {
+        background: #f8fafc;
+      }
+
+      /* Time */
+      .time {
+        width: 150px;
+        font-weight: bold;
+        color: #2563eb;
+        white-space: nowrap;
+      }
+
+      /* Subject */
+      .subject {
+        font-weight: 600;
+        color: #111827;
+      }
+
+      .teacher {
+        display: block;
+        margin-top: 5px;
+        color: #6b7280;
+        font-size: 13px;
+      }
+
+      /* Type */
+      .type {
+        display: inline-block;
+        padding: 4px 9px;
+        border-radius: 8px;
+        font-size: 12px;
+        font-weight: bold;
+        margin-left: 5px;
+        background: #dbeafe;
+        color: #1d4ed8;
+      }
+
+      /* Footer */
+      .footer {
+        text-align: center;
+        color: #6b7280;
+        margin-top: 30px;
+        font-size: 14px;
+      }
+
+      /* Mobile */
+      @media (max-width: 700px) {
+        body {
+          padding: 15px;
+        }
+
+        .header h1 {
+          font-size: 25px;
+        }
+
+        .day-title {
+          font-size: 18px;
+        }
+
+        table,
+        thead,
+        tbody,
+        th,
+        td,
+        tr {
+          display: block;
+        }
+
+        thead {
+          display: none;
+        }
+
+        tr {
+          padding: 15px;
+          border-bottom: 1px solid #e5e7eb;
+        }
+
+        td {
+          border: none;
+          padding: 6px 0;
+        }
+
+        .time {
+          width: auto;
+          margin-bottom: 5px;
+        }
+
+        .subject {
+          font-size: 15px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <h1>📚 Ҷадвали дарсӣ</h1>
+        <p>Гурӯҳи 3201-Б • Курси 2</p>
+      </header>
+
+      <!-- Душанбе -->
+      <section class="day">
+        <div class="day-title">📅 Душанбе</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Муқаддимаи ихтисос
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳамидова С.Р.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Муқаддимаи ихтисос
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳамидова С.Р.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Маърифати оиладорӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Абдулоева Ф.Б.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Математикаи олӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Муҳаммадсуфӣ А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Забони русӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Хомидов Б.З.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Сешанбе -->
+      <section class="day">
+        <div class="day-title">📅 Сешанбе</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Забони русӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Хомидов Б.З.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Муқаддимаи ихтисос
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳамидова С.Р.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Забони русӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Хомидов Б.З.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Маърифати оиладорӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Абдулоева Ф.Б.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Баҳисобгирии муҳосибӣ ва аудит
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳалимов И.А.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Чоршанбе -->
+      <section class="day">
+        <div class="day-title">📅 Чоршанбе</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Баҳисобгирии муҳосибӣ ва аудит
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Бобоев Ш.Н.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Баҳисобгирии муҳосибӣ ва аудит
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Бобоев Ш.Н.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Забони хориҷӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Юнусзода Ш.И.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Забони хориҷӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Юнусзода Ш.И.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Омор
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Қаландаров И.Э.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Панҷшанбе -->
+      <section class="day">
+        <div class="day-title">📅 Панҷшанбе</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Забони хориҷӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Юнусзода Ш.И.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Назарияи иқтисодӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Сангов С.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Назарияи иқтисодӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Сангов С.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Пул, қарз, бонк
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳалимзода М.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Омодагии дифои ҳарбӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Саторов Ш.Ч.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Ҷумъа -->
+      <section class="day">
+        <div class="day-title">📅 Ҷумъа</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Пул, қарз, бонк
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳалимзода М.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Баҳисобгирии муҳосибӣ ва аудит
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Ҳалимов И.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Пул, қарз, бонк
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Ҳалимзода М.А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Таърихи бонк
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Чураев С.О.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Омор
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Қаландаров И.Э.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Шанбе -->
+      <section class="day">
+        <div class="day-title">📅 Шанбе</div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Вақт</th>
+              <th>Фан</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="time">13:00 – 13:50</td>
+              <td>
+                <span class="subject">
+                  Математикаи олӣ
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Муҳаммадсуфӣ А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">14:00 – 14:50</td>
+              <td>
+                <span class="subject">
+                  Математикаи олӣ
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Муҳаммадсуфӣ А.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">15:00 – 15:50</td>
+              <td>
+                <span class="subject">
+                  Таърихи бонк
+                  <span class="type">лек</span>
+                </span>
+                <span class="teacher">Чураев С.О.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">16:00 – 16:50</td>
+              <td>
+                <span class="subject">
+                  Таърихи бонк
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Чураев С.О.</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="time">17:00 – 17:50</td>
+              <td>
+                <span class="subject">
+                  Омор
+                  <span class="type">ам</span>
+                </span>
+                <span class="teacher">Қаландаров И.Э.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <div class="footer">© 2026 • Ҷадвали дарсӣ • Гурӯҳи 3201-Б</div>
+    </div>
+  </body>
+</html>
